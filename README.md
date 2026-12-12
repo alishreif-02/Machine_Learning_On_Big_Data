@@ -1,4 +1,5 @@
-# CN7030-Big-Data
+#Machine Learning On Big Data
+
 Big Data Analytics & Machine Learning with PySpark
 
 A collection of hands-on Big Data Analytics and Machine Learning exercises developed as part of my CN7030 studies.
